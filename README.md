@@ -46,7 +46,7 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/fad0e44c-72dd-4354-b972-53b0f1f732f4" />
+<img width="1920" height="994" alt="Screenshot 2026-12-03 150704" src="https://github.com/user-attachments/assets/03354e90-0194-43ef-8cd8-0c52b1289410" />
 
 ### Name: AZIMATHUL MARLIYA 
 ### Register Number: 26018986
